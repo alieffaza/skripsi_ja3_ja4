@@ -1,0 +1,4 @@
+scenario,run_dir,gt_success,raw_tls_events,matched_unique_ports,ja3_dominant,ja3_S,ja3_D,ja3_V,ja4_dominant,ja4_S,ja4_D,ja4_V
+grease,grease_20270102T080017Z,50,100,50,0a4641b956441186f42c363d2611ef7b,1.0,0.0,1,t13d0507h1_e133e205ac38_f0ee75b7fc8c,1.0,0.0,1
+extension_order,extension_order_20270102T082910Z,50,100,50,f783507edda5cb58839e0830e1da1129,1.0,0.0,1,t13d0507h1_e133e205ac38_f0ee75b7fc8c,1.0,0.0,1
+sigalg_order,sigalg_order_20270102T091236Z,50,50,50,0a4641b956441186f42c363d2611ef7b,1.0,0.0,1,t13d0507h1_e133e205ac38_a4d45a5fbff8,1.0,0.0,1

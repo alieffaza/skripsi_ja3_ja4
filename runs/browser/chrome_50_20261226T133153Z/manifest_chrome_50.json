@@ -1,0 +1,23 @@
+{
+  "browser": "chrome",
+  "run_user": "za",
+  "target_url": "https://localhost:8443/",
+  "count_requested": 50,
+  "ok_or_timeout_count": 50,
+  "delay_seconds": 0.4,
+  "start_epoch_utc": 1798291913,
+  "end_epoch_utc": 1798292442,
+  "eve_start_line": 41845,
+  "eve_end_line": 44452,
+  "snapshot_eve": "/home/za/skripsi/runs/browser/chrome_50_20261226T133153Z/eve_chrome_50.json",
+  "ground_truth_csv": "/home/za/skripsi/runs/browser/chrome_50_20261226T133153Z/ground_truth_chrome_50.csv",
+  "pcap_capture": {
+    "source_path": "/home/za/skripsi/runs/browser/chrome_50_20261226T133103Z.pcap",
+    "session_link": "/home/za/skripsi/runs/browser/chrome_50_20261226T133153Z/chrome_50_20261226T133103Z.pcap",
+    "size_bytes": 876666,
+    "packets_captured_reported": 2631,
+    "packets_filtered_reported": 5262,
+    "kernel_drops_reported": 0,
+    "note": "PCAP dimulai ~50 detik sebelum iterasi 1 (pre-roll sesi)."
+  }
+}

@@ -1,0 +1,2 @@
+scenario,gt_file,n_gt_success,eve_raw_rows,n_dedup_analysis,missing_ports_count,ja3_stability_pct,ja3_drift_pct,ja3_diversity,ja4_stability_pct,ja4_drift_pct,ja4_diversity
+cipher_order,ground_truth_cipher_order_20261220T041151Z.csv,50,100,50,0,0.0,100.0,1,100.0,0.0,1

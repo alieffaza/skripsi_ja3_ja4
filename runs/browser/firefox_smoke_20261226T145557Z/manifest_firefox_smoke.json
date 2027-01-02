@@ -1,0 +1,11 @@
+{
+  "browser": "firefox",
+  "mode": "smoke_single_run",
+  "target_url": "https://localhost:8443/",
+  "exit_code": 124,
+  "start_epoch_utc": 1798296957,
+  "end_epoch_utc": 1798296967,
+  "eve_start_line": 46625,
+  "eve_end_line": 46762,
+  "snapshot_eve": "/home/za/skripsi/runs/browser/firefox_smoke_20261226T145557Z/eve_firefox_smoke.json"
+}

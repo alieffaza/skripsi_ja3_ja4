@@ -1,0 +1,12 @@
+{
+  "browser": "chrome",
+  "target_url": "https://localhost:8443/",
+  "count_requested": 50,
+  "delay_seconds": 0.4,
+  "start_epoch_utc": 1798291544,
+  "end_epoch_utc": 1798291571,
+  "eve_start_line": 41658,
+  "eve_end_line": 41669,
+  "snapshot_eve": "/home/za/skripsi/runs/browser/chrome_50_20261226T132544Z/eve_chrome_50.json",
+  "ground_truth_csv": "/home/za/skripsi/runs/browser/chrome_50_20261226T132544Z/ground_truth_chrome_50.csv"
+}

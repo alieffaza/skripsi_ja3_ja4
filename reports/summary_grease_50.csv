@@ -1,0 +1,2 @@
+scenario,gt_file,n_gt_success,eve_raw_rows,n_dedup_analysis,missing_ports_count,ja3_stability_pct,ja3_drift_pct,ja3_diversity,ja4_stability_pct,ja4_drift_pct,ja4_diversity
+grease,ground_truth_grease_20261220T035240Z.csv,50,100,50,0,100.0,0.0,1,100.0,0.0,1

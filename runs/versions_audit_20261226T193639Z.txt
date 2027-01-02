@@ -1,0 +1,27 @@
+=== OS & KERNEL ===
+Linux za-thinkpad 7.0.0-44-generic #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Linux Mint"
+VERSION="22.3 (Zena)"
+ID=linuxmint
+ID_LIKE="ubuntu debian"
+PRETTY_NAME="Linux Mint 22.3"
+=== CORE TOOLS ===
+This is Suricata version 8.0.9 RELEASE
+nginx version: nginx/1.24.0 (Ubuntu)
+TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3).
+
+tcpdump version 4.99.4
+libpcap version 1.10.4 (with TPACKET_V3)
+Google Chrome 159.0.8154.112 
+Mozilla Firefox 162.0.1
+=== PYTHON & VENV PACKAGES ===
+Python 3.12.3
+scapy: NOT INSTALLED (No package metadata was found for scapy)
+pandas: 3.1.2
+numpy: 2.5.5
+matplotlib: 3.11.2
+ssl: OpenSSL 3.0.13 30 Jan 2024
+=== EXTRA RELEVANT TOOLS ===
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+jq-1.7
+Python 3.12.3

@@ -1,0 +1,26 @@
+{
+  "browser": "firefox",
+  "run_user": "za",
+  "target_url": "https://localhost:8443/",
+  "count_requested": 50,
+  "ok_or_timeout_count": 50,
+  "delay_seconds": 0.4,
+  "start_epoch_utc": 1798297860,
+  "end_epoch_utc": 1798298388,
+  "eve_start_line": 47164,
+  "eve_end_line": 57249,
+  "snapshot_eve": "/home/za/skripsi/runs/browser/firefox_50_20261226T151100Z/eve_firefox_50.json",
+  "ground_truth_csv": "/home/za/skripsi/runs/browser/firefox_50_20261226T151100Z/ground_truth_firefox_50.csv",
+  "pcap_capture": {
+    "source_path": "/home/za/skripsi/runs/browser/firefox_50_20261226T150959Z.pcap",
+    "session_link": "/home/za/skripsi/runs/browser/firefox_50_20261226T151100Z/firefox_50_20261226T150959Z.pcap",
+    "size_bytes": 638124,
+    "packets_captured_reported": 1725,
+    "packets_filtered_reported": 3450,
+    "kernel_drops_reported": 0,
+    "tshark_client_hello_8443": 150,
+    "tshark_unique_src_port": 150,
+    "tshark_ext_41_count": 0,
+    "note": "PCAP dimulai ~61 detik sebelum folder sesi (pre-roll); rekonsiliasi 150/150 cocok penuh."
+  }
+}

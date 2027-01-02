@@ -1,0 +1,20 @@
+{
+  "eve_tls_raw_count": 0,
+  "dedup_src_port_count": 0,
+  "ja3": {
+    "n": 0,
+    "baseline": null,
+    "stability_pct": 0.0,
+    "drift_pct": 0.0,
+    "diversity_v": 0,
+    "counts": {}
+  },
+  "ja4": {
+    "n": 0,
+    "baseline": null,
+    "stability_pct": 0.0,
+    "drift_pct": 0.0,
+    "diversity_v": 0,
+    "counts": {}
+  }
+}

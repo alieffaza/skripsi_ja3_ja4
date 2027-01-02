@@ -1,0 +1,6 @@
+scenario,gt_file,n_gt_success,eve_raw_rows,n_dedup_analysis,missing_ports_count,ja3_stability_pct,ja3_drift_pct,ja3_diversity,ja4_stability_pct,ja4_drift_pct,ja4_diversity
+baseline,ground_truth_baseline_20261220T040334Z.csv,50,100,50,0,100.0,0.0,1,100.0,0.0,1
+grease,ground_truth_grease_20261220T035240Z.csv,50,100,50,0,100.0,0.0,1,100.0,0.0,1
+extension_order,ground_truth_extension_order_20261220T035250Z.csv,50,100,50,0,100.0,0.0,1,100.0,0.0,1
+cipher_order,ground_truth_cipher_order_20261220T041151Z.csv,50,100,50,0,0.0,100.0,1,100.0,0.0,1
+sigalg_order,ground_truth_sigalg_order_20261220T041201Z.csv,50,100,50,0,100.0,0.0,1,100.0,0.0,1

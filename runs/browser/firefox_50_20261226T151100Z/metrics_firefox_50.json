@@ -1,0 +1,25 @@
+{
+  "raw_events_count": 10085,
+  "eve_tls_raw_count": 150,
+  "dedup_src_port_count": 150,
+  "ja3": {
+    "n": 150,
+    "baseline": "9d42e90b0225e779f03141ddcd699df2",
+    "stability_pct": 100.0,
+    "drift_pct": 0.0,
+    "diversity_v": 1,
+    "counts": {
+      "9d42e90b0225e779f03141ddcd699df2": 150
+    }
+  },
+  "ja4": {
+    "n": 150,
+    "baseline": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "stability_pct": 100.0,
+    "drift_pct": 0.0,
+    "diversity_v": 1,
+    "counts": {
+      "t13d1517h2_8daaf6152771_3cbfd9057e0d": 150
+    }
+  }
+}

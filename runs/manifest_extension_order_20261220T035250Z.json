@@ -1,0 +1,49 @@
+{
+  "run_id": "extension_order_20261220T035250Z",
+  "target": "127.0.0.1:8443",
+  "count": 50,
+  "delay_sec": 0.2,
+  "profile": {
+    "scenario": "extension_order",
+    "rfc8446_compliant_fields": {
+      "signature_algorithms": [
+        "ecdsa_secp256r1_sha256",
+        "rsa_pss_rsae_sha256",
+        "rsa_pkcs1_sha256",
+        "ecdsa_secp384r1_sha384",
+        "rsa_pss_rsae_sha384"
+      ],
+      "key_share": [
+        "x25519",
+        "secp256r1"
+      ]
+    },
+    "grease_fixed_list": [
+      "0x0a0a",
+      "0x1a1a",
+      "0x2a2a",
+      "0x3a3a",
+      "0x4a4a"
+    ],
+    "grease_active": [],
+    "extensions_order": [
+      "psk_key_exchange_modes",
+      "supported_versions",
+      "key_share",
+      "signature_algorithms",
+      "status_request",
+      "application_layer_protocol_negotiation",
+      "session_ticket",
+      "supported_groups",
+      "ec_point_formats",
+      "server_name"
+    ],
+    "ciphers_order": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256",
+      "TLS_AES_128_GCM_SHA256",
+      "ECDHE-ECDSA-AES128-GCM-SHA256",
+      "ECDHE-RSA-AES128-GCM-SHA256"
+    ]
+  }
+}
